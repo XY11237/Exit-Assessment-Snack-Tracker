@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Snack Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Snack Tracker</h1>
+    </header>
+    <main>
+        <label for="search">Search snacks</label>
+        <input id="search" type="text">
+        <h2>Add Your Own Snack</h2>
+
+        <form id="form">
+            <label>
+                Name
+                <input name="name">
+            </label>
+            <label>
+                Category
+                <input name="category" type="text">
+            </label>
+            <label>
+                Calories
+                <input name="calories" type="number">
+            </label>
+            <button type="submit">Add Snack</button>
+        </form>
+
+        <p id="error"></p>
+        <ul id="list"></ul>
+    </main>
+</body>
+
+</html>

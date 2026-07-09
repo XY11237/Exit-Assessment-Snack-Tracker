@@ -1,0 +1,64 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4efff;
+    color: #222;
+}
+
+header{
+    color: #40297a;
+    text-align: center;
+    padding: 20px;
+    background: #f4efff;
+}
+
+main{
+    margin: auto;
+    padding: 20px;
+    background: #f4efff;
+    border-radius: 12px;
+}
+
+input{
+    padding: 8px;
+    margin: 5px;
+}
+
+button{
+    padding: 8px;
+    margin: 5px;
+}
+
+form{
+    display: grid;
+    gap: 10px;
+}
+
+label{
+    display: grid;
+    gap: 4px;
+    font-weight: bold;
+}
+
+li{
+    padding: 10px;
+    margin: 8px;
+    background: #f4efff;
+    cursor: pointer;
+}
+
+.eaten{
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+#error{
+    color: red;
+}
+
+h2 {
+    margin-top: 25px;
+    margin-bottom: 5px;
+    text-align: center;
+    color:#6c53ab;
+}
